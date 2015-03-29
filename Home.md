@@ -35,6 +35,9 @@ In the 4 experiments, we looked at the application-level performance in terms of
 From the bar chart in Figure \ref{fig:rt} we can see that the response time remains stable for each VMs in each cloud and roughly similar for each VM in both clouds for proportioned weights, while it shows there are a big variance for unproportioned weights between VMs in the two clouds and also between the VMs in the cloud that is under high load (e.g., in the first experiment Azure instances are under high load).
 From the bar chart in Figure \ref{fig:th} we can observe that there exists a noticeable variance between requests that has been served by the VMs in the both clouds and this shows an interesting observation. For example, in the first experiment in which the high load is on Azure instances, the mean throughput is very poor (i.e., around $9$ request/s), while the mean throughput for the second experiment is quite high. This shows that if the weights has been chosen in a unproportioned weights, even though the specification of VMs may be similar (as this is the case in our setting), the quality of services might be different in different clouds leading to either good or poor performance, while proportioned weights for global load balancer lead to a good performance as it is shown for experiments 3 and 4. 
 
+![Mean response time](https://github.com/imperial-modaclouds/modaclouds-multi-cloud-lb-reasoner/blob/master/experiments/rt-4experiments.png)
+
+![Mean throughput](https://github.com/imperial-modaclouds/modaclouds-multi-cloud-lb-reasoner/blob/master/experiments/th-4experiments.png)
 
 Experiment | Mean response time (mrt) | Confidence interval for mrt | Mean throughput (mth) | Confidence interval for mth | mrt/mth
 --- | --- | --- | ---- | ---- | ----
