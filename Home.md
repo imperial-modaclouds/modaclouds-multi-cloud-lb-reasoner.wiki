@@ -16,13 +16,13 @@ Experiment | LB policy | User classes | Number of users	| Experiment period | Sa
 
 Function | Class I | Class II
 -- | -- | --
-home |	1 | 1
+home | 1 | 1
 login |	1 | 1
-quickadd | 1 |	3
-cart add | 1 |	3
-main |	1 | 3
-checkout | 1 |	1
-payment | 1 |	1
+quickadd | 1 | 3
+cart add | 1 | 3
+main | 1 | 3
+checkout | 1 | 1
+payment | 1 | 1
 order history |	1 | 4
 logout | 1 | 1
 
