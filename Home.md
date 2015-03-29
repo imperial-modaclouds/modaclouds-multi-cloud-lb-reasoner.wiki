@@ -15,6 +15,7 @@ Experiment | LB policy | User classes | Number of users	| Experiment period | Sa
 4 | 1 | 2 | 60 | 60 min | 60 sec
 
 Function |	Class I |	Class II
+-- | -- | --
 home |	1 |	1
 login |	1 |	1
 quickadd |	1 |	3
