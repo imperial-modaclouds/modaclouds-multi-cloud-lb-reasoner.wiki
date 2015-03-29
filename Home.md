@@ -12,3 +12,8 @@ Experiment |	LB policy |	User classes |	Number of users	Experiment period |	Samp
 3 |	4 |	2 |	60 |	60 min	60 sec
 4 |	 1 |	2 |	60 |	60 min	60 sec
 
+
+First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
