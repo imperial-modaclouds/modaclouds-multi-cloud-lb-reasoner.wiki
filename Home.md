@@ -11,12 +11,12 @@ The main objective of this experiment was to demonstrate that a self-adaptive gl
 
 Cloud| VM | Zone | Type | No CPU | Memory (GB) | Cost
 --- | --- | --- | --- | --- | --- | ---
-EC2 | Ofbiz1 | eu-west-1a | m1.medium | 1 | 3.75 | 0.087 /hr
-EC2 |	Ofbiz2 | eu-west-1a | m1.medium | 1 | 3.75| 0.087 /hr
-EC2 |	Ofbiz3 | eu-west-1a | c3.large | 2 | 3.75 | 0.105 /hr
-Azure | Ofbiz1 | West Europe | Standard_D1 | 1 | 3.5 | 0.171 /hr
-Azure | Ofbiz2 | West Europe | Standard_D1 | 1 | 3.5 | 0.171 /hr
-Azure | Ofbiz3 | West Europe | Standard_D2 | 2 | 7 | 0.342 /hr
+EC2 | Ofbiz1 | eu-west-1a | m1.medium | 1 | 3.75 | 0.087/hr
+EC2 | Ofbiz2 | eu-west-1a | m1.medium | 1 | 3.75| 0.087/hr
+EC2 | Ofbiz3 | eu-west-1a | c3.large | 2 | 3.75 | 0.105/hr
+Azure | Ofbiz1 | West Europe | Standard_D1 | 1 | 3.5 | 0.171/hr
+Azure | Ofbiz2 | West Europe | Standard_D1 | 1 | 3.5 | 0.171/hr
+Azure | Ofbiz3 | West Europe | Standard_D2 | 2 | 7 | 0.342/hr
 
 Policy No. | LB policy | Weights (EC2, Azure)
 --- | --- | ---
