@@ -14,23 +14,35 @@ Experiment | LB policy | User classes | Number of users	| Experiment period | Sa
 3 | 4 | 2 | 60 | 60 min | 60 sec
 4 | 1 | 2 | 60 | 60 min | 60 sec
 
+
 Function | Class I | Class II
--- | -- | --
+--- | --- | ---
 home | 1 | 1
 login |	1 | 1
-quickadd | 1 | 3
+quick add | 1 | 3
 cart add | 1 | 3
 main | 1 | 3
 checkout | 1 | 1
 payment | 1 | 1
-order history |	1 | 4
+order history | 1 | 4
 logout | 1 | 1
+
+
 
 ## Results
 
 In the 4 experiments, we looked at the application-level performance in terms of response time and throughput. In the first two experiments we set unproportioned weights, while in the last two ones are proportioned weights according to consolidated and CPU policy. The results are presented in Figure \ref{fig:rt} (per minute average response time for each backend VM, the first three are EC2 VMs while the last three are Azure VMs in each experiment) and Figure \ref{fig:th} (request served per second) in terms of mean response time and throughput for each VM at the backend and also summarized by calculating the mean response time (rt) and throughput (th) as well as their respective confidence intervals (CI) for all VMs in Table \ref{tab:resultsummary}. In order to provide a clear recommendation, we also needed a metric to rank the policies for multi-cloud load-balancing. For this purpose, we used the ratio of mean response time to mean throughput as reported in Table \ref{tab:resultsummary}. According to this metric, a lower value demonstrates a better policy as it shows a lower response time and a higher throughput as a result of that multi-cloud load balancing policy that is in place as the controlled variable in the experiments. 
 From the bar chart in Figure \ref{fig:rt} we can see that the response time remains stable for each VMs in each cloud and roughly similar for each VM in both clouds for proportioned weights, while it shows there are a big variance for unproportioned weights between VMs in the two clouds and also between the VMs in the cloud that is under high load (e.g., in the first experiment Azure instances are under high load).
 From the bar chart in Figure \ref{fig:th} we can observe that there exists a noticeable variance between requests that has been served by the VMs in the both clouds and this shows an interesting observation. For example, in the first experiment in which the high load is on Azure instances, the mean throughput is very poor (i.e., around $9$ request/s), while the mean throughput for the second experiment is quite high. This shows that if the weights has been chosen in a unproportioned weights, even though the specification of VMs may be similar (as this is the case in our setting), the quality of services might be different in different clouds leading to either good or poor performance, while proportioned weights for global load balancer lead to a good performance as it is shown for experiments 3 and 4. 
+
+
+Experiment | Mean response time (mrt) | Confidence interval for mrt | Mean throughput (mth) | Confidence interval for mth | mrt/mth
+--- | --- | --- | ---- | ---- | ----
+1 | 3.8868 | [-2.43,10.20] | 9.7577 | [-4.57,24.09] | 0.3983
+2 | 1.7108 | [-0.30,3.72] | 17.4831 | [1.40,33.56] | 0.0978
+3 | 0.3531 | [0.12,0.58] | 14.3971 | [-0.31,29.10] | 0.0245
+4 | 0.2880 | [0.14,0.43] | 15.6201 | [4.09,26.93] | 0.0184
+
 
 ## Conclusions
 
